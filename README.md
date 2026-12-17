@@ -10,7 +10,7 @@ The site runs on a separate multi-account platform: [aws-landing-zone](https://g
  
 ## Architecture
  
-![Architecture of the secure Django portfolio on AWS](docs/architecture.png)
+<img src="docs/architecture.png" alt="Architecture of the secure Django portfolio on AWS" width="600">
  
 The diagram source is [architecture.svg](docs/architecture.svg).
  
